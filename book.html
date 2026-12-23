@@ -21,18 +21,20 @@
   /* ---- roster grid ---- */
   #grid{display:flex;flex-wrap:wrap;justify-content:center;gap:44px 36px;
     max-width:1060px;margin:56px auto 0}
-  .card{width:250px}
+  .card{width:250px;color:inherit;text-decoration:none}
   .card img{width:190px;height:190px;border-radius:50%;object-fit:cover;
     border:2px solid rgba(255,210,63,.55);
     box-shadow:0 0 24px rgba(255,210,63,.22), 0 0 60px rgba(79,216,238,.10);
     transition:.3s}
-  .card img:hover{border-color:var(--gold);
+  .card:hover img{border-color:var(--gold);
     box-shadow:0 0 34px rgba(255,210,63,.5), 0 0 80px rgba(79,216,238,.2)}
   .card .name{margin-top:18px;font-size:16px;letter-spacing:.1em;font-weight:700}
   .card .bio{margin-top:8px;font-size:12px;line-height:1.55;color:var(--dim);
     min-height:56px}
   .card .cred{margin-top:10px;font-size:11px;letter-spacing:.18em;
     text-transform:uppercase;color:var(--gold)}
+  .card .more{margin-top:12px;font-size:13px;color:var(--ink)}
+  .card:hover .more{color:var(--gold)}
   .card.tba img{border-style:dashed;opacity:.35;
     box-shadow:none;filter:grayscale(1) brightness(.5)}
   .card.tba .name{color:var(--dim)}
@@ -61,47 +63,53 @@
 
 <div id="grid">
 
-  <div class="card">
+  <a class="card" href="/zachariah">
     <img src="zachariah.png" alt="Zachariah Tourette's Tippett">
     <div class="name">Zachariah "Tourette's" Tippett</div>
     <div class="bio">Turns life with Tourette syndrome into sharp, unapologetic comedy. Fearless storyteller, four-time Kill Tony guest.</div>
     <div class="cred">Book winner on Kill Tony</div>
-  </div>
+    <div class="more">Meet Zachariah &rarr;</div>
+  </a>
 
-  <div class="card">
+  <a class="card" href="/drew">
     <img src="drew.png" alt="Drew Blues">
     <div class="name">Drew Blues</div>
     <div class="bio">Texas-born, Texas-raised, Texas funny. High-energy storytelling with a uniquely South Texas voice.</div>
     <div class="cred">Book winner on Kill Tony</div>
-  </div>
+    <div class="more">Meet Drew &rarr;</div>
+  </a>
 
-  <div class="card">
+  <a class="card" href="/al">
     <img src="bigal.png" alt="Big Al Gonzales">
     <div class="name">Big Al Gonzales</div>
     <div class="bio">Marine Corps veteran and Funniest in South Texas 2018. Performed for troops around the world.</div>
     <div class="cred">Book winner on Kill Tony</div>
-  </div>
+    <div class="more">Meet Big Al &rarr;</div>
+  </a>
 
-  <div class="card">
+  <a class="card" href="/mio">
     <img src="mio.png" alt="Mio Love">
     <div class="name">Mio Love</div>
     <div class="bio">Puerto Rican stand-up, Army veteran, and mother — fearless honesty from military life to motherhood.</div>
     <div class="cred">Book winner on Kill Tony</div>
-  </div>
+    <div class="more">Meet Mio &rarr;</div>
+  </a>
 
-  <div class="card">
+  <a class="card" href="/kris">
     <img src="kris.png" alt="Kris Bolstad">
     <div class="name">Kris Bolstad</div>
     <div class="bio">San Antonio host and Texas original — decades of wild stories from a lifetime in the Hill Country.</div>
     <div class="cred">Book winner on Kill Tony</div>
-  </div>
+    <div class="more">Meet Kris &rarr;</div>
+  </a>
 
-  <div class="card">
+  <a class="card" href="/ryan">
     <img src="ryan.png" alt="Ryan Shields">
     <div class="name">Ryan Shields</div>
     <div class="bio">Road-tested San Antonio comic — toured with headliners, festival alum, appeared on Paramount+'s Landman.</div>
     <div class="cred">Book winner on Kill Tony</div>
-  </div>
+    <div class="more">Meet Ryan &rarr;</div>
+  </a>
 
 </div>
 
@@ -110,7 +118,7 @@
   <div class="note">Casinos &middot; Comedy clubs &middot; Corporate &amp; private events</div>
 </div>
 
-<a id="home" href="swearjar-min.html">&larr; back</a>
+<a id="home" href="/">&larr; back</a>
 
 </body>
 </html>

@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/bigal", "destination": "/al", "permanent": false }
+  ]
+}
