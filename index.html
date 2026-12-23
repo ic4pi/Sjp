@@ -75,17 +75,30 @@
     96%{filter:brightness(1.03) drop-shadow(0 0 8px rgba(255,210,63,.78))}
   }
 
-  /* gold shimmer sweeping across the baked-in tagline */
+  /* faint reflected glow on the tagline, from the bottle sitting above it -
+     fixed in place (no sweep), brightening only when the bottle itself surges,
+     never bright enough to wash out the text */
   #shimmer{position:absolute;left:9%;top:89.29%;width:82.18%;height:5.71%;
     pointer-events:none;mix-blend-mode:screen;
-    background:linear-gradient(110deg,
-      transparent 30%, rgba(255,255,255,.9) 47%, var(--gold) 50%, rgba(255,255,255,.9) 53%,
-      transparent 70%);
-    background-size:280% 100%;background-position:150% 0;
-    animation:shimmerSweep 3.2s ease-in-out 3s infinite}
-  @keyframes shimmerSweep{
-    0%,35%{background-position:150% 0}
-    70%,100%{background-position:-50% 0}
+    background:radial-gradient(ellipse 16% 100% at 44% 50%,
+      rgba(255,210,63,1) 0%, rgba(255,210,63,.5) 35%, transparent 72%);
+    opacity:.08;
+    animation:taglineGlow 5.6s linear infinite}
+  @keyframes taglineGlow{
+    0%,100%{opacity:.08}
+    2%{opacity:.08}
+    2.3%{opacity:.26}
+    2.6%{opacity:.08}
+    3.1%{opacity:.34}
+    3.4%{opacity:.08}
+    40%{opacity:.08}
+    40.3%{opacity:.3}
+    40.6%{opacity:.16}
+    41%{opacity:.36}
+    41.4%{opacity:.08}
+    85%{opacity:.08}
+    85.3%{opacity:.28}
+    85.7%{opacity:.08}
   }
 
   #email{display:inline-block;margin-top:40px;color:var(--ink);text-decoration:none;
