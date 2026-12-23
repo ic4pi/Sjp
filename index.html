@@ -32,27 +32,13 @@
     opacity:0;animation:fadein .8s ease 2s forwards}
   @keyframes fadein{to{opacity:1}}
 
-  #wordmark{display:inline-block;width:clamp(280px,62vw,620px);height:auto;margin-top:26px;
+  #wordmark{display:inline-block;width:clamp(240px,46vw,460px);height:auto;margin-top:26px;
     filter:drop-shadow(0 0 12px rgba(255,255,255,.15));
     opacity:0;transform:translateY(18px);
     animation:rise 1s cubic-bezier(.2,.9,.3,1.1) 2.2s forwards;
     transition:filter .3s}
   @keyframes rise{to{opacity:1;transform:none}}
   #wordmark:hover{filter:drop-shadow(0 0 22px rgba(255,210,63,.5))}
-
-  #tag{margin-top:30px;
-    font-size:clamp(11px,1.3vw,14px);letter-spacing:.32em;text-transform:uppercase;
-    background:linear-gradient(110deg,
-      rgba(242,242,242,.55) 38%, #ffffff 47%, var(--gold) 50%, #ffffff 53%,
-      rgba(242,242,242,.55) 62%);
-    background-size:280% 100%;background-position:120% 0;
-    -webkit-background-clip:text;background-clip:text;color:transparent;
-    opacity:0;animation:shine 1.8s ease 2.9s forwards}
-  @keyframes shine{
-    0%{opacity:0;background-position:120% 0}
-    25%{opacity:1}
-    100%{opacity:1;background-position:-30% 0}
-  }
 
   #email{display:inline-block;margin-top:40px;color:var(--ink);text-decoration:none;
     font-size:clamp(14px,1.8vw,19px);letter-spacing:.16em;
@@ -76,8 +62,7 @@
 </div>
 
 <div id="stage">
-  <img id="wordmark" src="wordmark.png" alt="SWEAR JAR" width="1100" height="193">
-  <div id="tag">Swear to fill jars. Sworn to fill seats.</div>
+  <img id="wordmark" src="wordmark-full.png" alt="Swear Jar Productions — Swear to fill jars. Sworn to fill seats." width="1044" height="280">
   <br>
   <a id="book" href="book.html">Book the show</a>
   <br>
